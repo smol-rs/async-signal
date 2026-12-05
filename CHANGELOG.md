@@ -1,3 +1,7 @@
+# Version 0.2.15
+
+- Update to `windows-sys` v0.101. (#62)
+
 # Version 0.2.14
 
 - Fix build error on haiku. (#59)

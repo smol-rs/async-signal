@@ -27,6 +27,7 @@ atomic-waker = "1.1.1"
 slab = "0.4.8"
 
 [target.'cfg(windows)'.dependencies.windows-sys]
+# When opening a PR updating this, please read the note in https://github.com/smol-rs/smol/issues/391.
 version = "0.101"
 default-features = false
 features = [
